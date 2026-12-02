@@ -150,9 +150,9 @@ jholt1988: generate a commit message
 
 GitHub Copilot: I'll help you generate a commit message for your staged changes. Let me first examine the commit message file to see what changes are being committed. 
 
-Read [](../../.git/COMMIT_EDITMSG#1-1), lines 1 to 50
+Read `.git/COMMIT_EDITMSG`, lines 1 to 50
 
-Read [](../../.git/COMMIT_EDITMSG#51-51), lines 51 to 101
+Read `.git/COMMIT_EDITMSG`, lines 51 to 101
 
 Based on the extensive changes being committed, I'll generate a comprehensive commit message that captures the scope of this major update: 
 
