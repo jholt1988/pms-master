@@ -559,7 +559,7 @@ The service validates document sizes before uploading.
 ## Webhook Configuration
 
 > **📘 Quick Start**: See [QUICK_START_WEBHOOK.md](./QUICK_START_WEBHOOK.md) for fastest setup instructions.
-
+>
 > **📖 Detailed Guide**: See [WEBHOOK_SSL_SETUP.md](./WEBHOOK_SSL_SETUP.md) for complete step-by-step instructions.
 
 ### SSL/HTTPS Requirements
