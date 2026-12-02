@@ -208,7 +208,7 @@ All issues assigned to appropriate milestones:
 
 ### Immediate (Today)
 1. **Set up GitHub Project Board** (30 minutes)
-   - Go to: https://github.com/jholt1988/pms/projects
+   - Go to: https://github.com/users/jholt1988/projects
    - Click "New project" → Select "Board" template
    - Name: "KeyCheck Integration"
    - Follow configuration guide: `docs/GITHUB_PROJECT_BOARD.md`

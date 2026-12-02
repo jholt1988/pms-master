@@ -25,11 +25,11 @@ Each row is verified against the normalized module story files using these check
 
 Canonical repo story homes used for this matrix:
 
-- leasing, screening, onboarding: [ai-prescreening.md](/c:/Users/plabr/Dev/pms-master/docs/user-stories/ai-prescreening.md)
-- move-in, maintenance, communications, dashboard: [tenant-portal-web.md](/c:/Users/plabr/Dev/pms-master/docs/user-stories/tenant-portal-web.md)
-- payments, legal, reporting, accounting, audit: [backend-services.md](/c:/Users/plabr/Dev/pms-master/docs/user-stories/backend-services.md)
-- escrow, settlement, governance: [contracts.md](/c:/Users/plabr/Dev/pms-master/docs/user-stories/contracts.md)
-- renewals, listing-price analytics: [rent-optimization-ml.md](/c:/Users/plabr/Dev/pms-master/docs/user-stories/rent-optimization-ml.md)
+- leasing, screening, onboarding: [ai-prescreening.md](./ai-prescreening.md)
+- move-in, maintenance, communications, dashboard: [tenant-portal-web.md](./tenant-portal-web.md)
+- payments, legal, reporting, accounting, audit: [backend-services.md](./backend-services.md)
+- escrow, settlement, governance: [contracts.md](./contracts.md)
+- renewals, listing-price analytics: [rent-optimization-ml.md](./rent-optimization-ml.md)
 
 ## Code Alignment Update
 

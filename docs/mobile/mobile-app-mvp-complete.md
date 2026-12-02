@@ -682,11 +682,11 @@ The delivered 90% represents complete core tenant functionality suitable for MVP
 ## 📞 Questions & Support
 
 ### Documentation Reference
-- **Setup & Development:** [QUICK_START.md](./tenant_portal_mobile/QUICK_START.md)
-- **Features & Architecture:** [MVP_COMPLETION_SUMMARY.md](./tenant_portal_mobile/MVP_COMPLETION_SUMMARY.md)
-- **Deployment Process:** [DEPLOYMENT_GUIDE.md](./tenant_portal_mobile/DEPLOYMENT_GUIDE.md)
-- **Current Status:** [PROJECT_STATUS.md](./tenant_portal_mobile/PROJECT_STATUS.md)
-- **Quick Reference:** [MVP_DELIVERED.md](./tenant_portal_mobile/MVP_DELIVERED.md)
+- **Setup & Development:** [QUICK_START.md](../../tenant_portal_mobile/QUICK_START.md)
+- **Features & Architecture:** [MVP_COMPLETION_SUMMARY.md](../../tenant_portal_mobile/MVP_COMPLETION_SUMMARY.md)
+- **Deployment Process:** [DEPLOYMENT_GUIDE.md](../../tenant_portal_mobile/DEPLOYMENT_GUIDE.md)
+- **Current Status:** [PROJECT_STATUS.md](../../tenant_portal_mobile/PROJECT_STATUS.md)
+- **Quick Reference:** [MVP_DELIVERED.md](../../tenant_portal_mobile/MVP_DELIVERED.md)
 
 ### Project Location
 ```

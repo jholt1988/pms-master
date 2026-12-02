@@ -2,7 +2,7 @@
 
 **Date:** November 11, 2025  
 **Project:** KeyCheck Integration (#3)  
-**URL:** https://github.com/users/jholt1988/projects/3
+**URL:** https://github.com/users/jholt1988/projects
 
 ---
 
@@ -29,7 +29,7 @@ The following steps must be completed in the GitHub web interface:
 
 ### Step 1: Configure Phase Field Options
 
-1. Open project: https://github.com/users/jholt1988/projects/3
+1. Open project: https://github.com/users/jholt1988/projects
 2. Click "⚙️" (Settings) in top right
 3. Find "Phase" field → Click "Edit"
 4. Add these options (in order):
@@ -273,7 +273,7 @@ Once the board is fully configured:
 
 For additional help:
 - **GitHub Projects Docs:** https://docs.github.com/en/issues/planning-and-tracking-with-projects
-- **Project URL:** https://github.com/users/jholt1988/projects/3
+- **Project URL:** https://github.com/users/jholt1988/projects
 - **Repository:** https://github.com/jholt1988/pms
 
 ---

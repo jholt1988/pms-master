@@ -335,6 +335,6 @@ Planned improvements:
 **Solution:** Ensure `useSearchParams` is implemented correctly
 
 ## Related Documentation
-- [Authentication](Authentication.md)
-- [Rental Application](Rental-Application.md)
-- [Architecture](../ARCHITECTURE.md)
+- [Authentication](authentication.md)
+- [Rental Application](rental-application.md)
+- [Architecture](architecture.md)

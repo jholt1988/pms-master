@@ -413,7 +413,7 @@ docker-compose down
 
 - FastAPI Documentation: https://fastapi.tiangolo.com
 - XGBoost Guide: https://xgboost.readthedocs.io
-- Zillow API: https://www.zillow.com/howto/api/
+- Zillow API: https://www.zillowgroup.com/developers/
 - Rentometer API: https://www.rentometer.com/api
 
 ## ✅ Verification Checklist

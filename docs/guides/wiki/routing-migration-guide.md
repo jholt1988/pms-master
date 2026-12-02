@@ -403,10 +403,10 @@ If you encounter issues after this update:
 
 ## Related Documentation
 
-- [Routing System](Routing-System.md) - Complete routing documentation
-- [Authentication](Authentication.md) - Auth flow and guards
-- [Changelog](Changelog.md) - Detailed change history
-- [Architecture](../ARCHITECTURE.md) - System architecture
+- [Routing System](routing-system.md) - Complete routing documentation
+- [Authentication](authentication.md) - Auth flow and guards
+- [Changelog](changelog.md) - Detailed change history
+- [Architecture](architecture.md) - System architecture
 
 ---
 

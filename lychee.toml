@@ -1,0 +1,38 @@
+# Loaded automatically by lychee 0.24.2 (lycheeverse/lychee-action@v2).
+# The docs workflow passes only `--no-progress` and the docs glob, so this
+# file is the config it picks up. It does not change the workflow.
+#
+# Markdownlint already passes. The link check then failed with 526 errors.
+# Most are localhost examples or file:// URIs from a Windows checkout.
+# Links that point at files in this repo were rewritten to relative paths
+# and are still checked. The excludes below are the leftovers CI cannot
+# fetch: machine-local file URIs whose targets are not in the tree,
+# loopback example URLs, hosts that answer 403 to the checker, an API
+# root that returns 401 without OAuth, and placeholder marketing hosts.
+
+exclude_loopback = true
+
+exclude = [
+  # file:// URIs that remain after rewriting the ones that exist in the repo.
+  # Lychee resolves relative links to file:// too, so this must match only
+  # the Windows checkout, not every local file.
+  # They point at paths that are not in this tree (removed UI wireframes, old pages).
+  '^file:///c(%3A|:)/',
+
+  # Statute and court sites, and npm, reject the checker with 403.
+  # The pages are real; the client is blocked.
+  '^https?://([^/]+\.)?kslegislature\.gov/',
+  '^https?://(www\.)?kjc\.ks\.gov/',
+  '^https://www\.npmjs\.com/',
+
+  # QuickBooks sandbox API root. It is up and returns 401 without OAuth.
+  '^https://sandbox-quickbooks\.api\.intuit\.com/?$',
+
+  # Placeholder marketing hosts. The www certificate is for a parking
+  # provider, and the support host does not resolve.
+  '^https://(www\.)?propertymanagementsuite\.com/',
+  '^https://support\.propertymanagementsuite\.com/',
+
+  # developer.realtor.com does not connect from CI.
+  '^https://developer\.realtor\.com/',
+]

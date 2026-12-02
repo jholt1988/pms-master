@@ -90,7 +90,7 @@ Created first three tasks from Phase 1:
    - Tag with correct labels and story points
 
 3. **Set Up GitHub Project Board**
-   - Go to: https://github.com/jholt1988/pms/projects
+   - Go to: https://github.com/users/jholt1988/projects
    - Click "New project" → Select "Board" template
    - Name: "KeyCheck Integration"
    - Configure columns, custom fields, and views per `docs/GITHUB_PROJECT_BOARD.md`
