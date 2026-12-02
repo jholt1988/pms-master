@@ -281,7 +281,7 @@ function MyForm() {
 ## Resources
 
 - [WCAG 2.1 Form Validation](https://www.w3.org/WAI/WCAG21/Understanding/error-identification.html)
-- [ARIA Authoring Practices - Forms](https://www.w3.org/WAI/ARIA/apg/patterns/form/)
+- [ARIA Authoring Practices - Forms](https://www.w3.org/WAI/ARIA/apg/patterns/)
 - [WebAIM Form Accessibility](https://webaim.org/techniques/forms/)
 
 ---

@@ -240,7 +240,7 @@ After configuring:
 ## Additional Resources
 
 - [DocuSign API Documentation](https://developers.docusign.com/docs/esign-rest-api/)
-- [HelloSign API Documentation](https://developers.hellosign.com/api/reference)
+- [HelloSign API Documentation](https://developers.hellosign.com/docs)
 - [Backend E-Signature Service Code](../../tenant_portal_backend/src/esignature/esignature.service.ts)
 
 ---

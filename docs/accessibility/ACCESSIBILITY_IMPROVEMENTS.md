@@ -1,4 +1,4 @@
- # Accessibility Improvements Log
+# Accessibility Improvements Log
 
 This document tracks accessibility improvements made to achieve WCAG 2.1 A/AA compliance.
 

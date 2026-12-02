@@ -263,7 +263,7 @@ Response: UpdatedApplication
 - Contact property manager if >3 days with no update
 
 ## Related Documentation
-- [Routing System](Routing-System.md)
-- [Authentication](Authentication.md)
-- [Payments](Payments.md) - For application fee processing
-- [Tenant Screening](Tenant-Screening.md) - Background check integration
+- [Routing System](routing-system.md)
+- [Authentication](authentication.md)
+- [Payments](payments.md) - For application fee processing
+- [Tenant Screening](tenant-screening.md) - Background check integration

@@ -510,13 +510,13 @@ ORDER BY "createdAt" DESC;
 ## 📚 Documentation
 
 ### User Documentation
-- [AI Features Development Plan](./docs/AI_FEATURES_DEVELOPMENT_PLAN.md)
-- [Executive Summary](./docs/AI_FEATURE_INTEGRATION_EXECUTIVE_SUMMARY.md)
-- [Architecture Diagram](./docs/AI_FEATURE_INTEGRATION_PLAN_ARCHITECTURE.txt)
-- [Implementation Summary](./RENT_OPTIMIZATION_IMPLEMENTATION.md)
+- [AI Features Development Plan](./ai-features-development-plan.md)
+- [Executive Summary](./ai-feature-integration-executive-summary.md)
+- [Architecture Diagram](./ai-feature-integration-plan-architecture.txt)
+- [Implementation Summary](./rent-optimization-implementation.md)
 
 ### Developer Documentation
-- [AI Services README](./src/domains/shared/ai-services/README.md)
+- [AI Services README](../../tenant_portal_app/src/domains/shared/ai-services/README.md)
 - Environment variables template (`.env.example`)
 - Inline code documentation
 - TypeScript type definitions

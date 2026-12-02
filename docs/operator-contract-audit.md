@@ -460,7 +460,7 @@ Do not port stale pages:
 | C-003 | Stale `/payment-methods` frontend calls | Payment method workflows fail | Use `/payments/payment-methods`; retire stale page |
 | C-004 | Inspections list shape and missing/unclear `/inspections/requests` | Empty lists or failed inspection request panels | Canonicalize inspections and inspection requests |
 | C-005 | `applications` vs `rental-applications` ambiguity | Application workflows can hit wrong lifecycle | Define public application vs manager review routes |
-| C-006 | Reporting route typo ` delinquency-report` | Delinquency report route likely unreachable | Fix route and add route test |
+| C-006 | Reporting route typo (leading space in `delinquency-report`) | Delinquency report route likely unreachable | Fix route and add route test |
 | C-007 | Global prefix exclusions and controller aliases | Route behavior hard to reason about | Canonical `/api` routes and deprecate aliases |
 
 ## 8. Next Actions
