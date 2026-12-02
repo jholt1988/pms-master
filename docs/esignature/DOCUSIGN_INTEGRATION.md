@@ -238,13 +238,13 @@ curl -X POST https://account-d.docusign.com/oauth/token \
   -d "client_id={YOUR_INTEGRATION_KEY}"
 ```
 
-The JWT assertion is a signed JWT token. You'll need to create this programmatically. See [DocuSign JWT Grant documentation](https://developers.docusign.com/docs/esign-rest-api/esign101/concepts/oauth/jwt/) for details.
+The JWT assertion is a signed JWT token. You'll need to create this programmatically. See [DocuSign JWT Grant documentation](https://developers.docusign.com/platform/auth/jwt/) for details.
 
 #### Option C: Quick Test Token (Using DocuSign OAuth Tool)
 
 For quick testing, you can use DocuSign's OAuth tool:
 
-1. Go to [DocuSign OAuth Tool](https://developers.docusign.com/oauth-tool)
+1. Go to [DocuSign JWT grant](https://developers.docusign.com/platform/auth/jwt/)
 2. Select your Integration Key
 3. Click **"Generate Token"**
 4. Sign in and grant permissions
@@ -384,7 +384,7 @@ This is one of the most common OAuth errors. The redirect URI in your authorizat
    ```
 
 5. **Quick test:**
-   - Use DocuSign's OAuth tool: https://developers.docusign.com/oauth-tool
+   - Use the DocuSign JWT grant docs: https://developers.docusign.com/platform/auth/jwt/
    - Select your Integration Key
    - It will show you the correct redirect URI format
    - Copy that format for your manual requests
@@ -559,7 +559,7 @@ The service validates document sizes before uploading.
 ## Webhook Configuration
 
 > **📘 Quick Start**: See [QUICK_START_WEBHOOK.md](./QUICK_START_WEBHOOK.md) for fastest setup instructions.
-
+>
 > **📖 Detailed Guide**: See [WEBHOOK_SSL_SETUP.md](./WEBHOOK_SSL_SETUP.md) for complete step-by-step instructions.
 
 ### SSL/HTTPS Requirements

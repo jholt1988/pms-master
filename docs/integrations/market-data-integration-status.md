@@ -97,7 +97,7 @@ curl "https://www.rentometer.com/api/v3/summary?..."
 
 ### Priority 1: Verify API Access
 1. **Check Rentometer Documentation**
-   - Visit: https://www.rentometer.com/developers
+   - Visit: https://www.rentometer.com/
    - Verify correct API endpoint structure
    - Check API version (may be v4 or different path)
    - Review authentication requirements
@@ -266,7 +266,7 @@ The Rentometer API integration is blocked by an external issue (404 endpoint err
 ## Resources
 
 - Rentometer Website: https://www.rentometer.com
-- API Documentation: https://www.rentometer.com/developers (verify)
+- API Documentation: https://www.rentometer.com/ (verify)
 - Support: Contact through Rentometer dashboard
 - Alternative APIs:
   - Zillow: https://www.zillow.com/howto/api/APIOverview.htm

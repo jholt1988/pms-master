@@ -63,7 +63,7 @@ External routes:
 | Messaging | `/api/messaging` | `messaging` | `MessagingController` | Yes | P0/P1 | Conversations and messages P1; bulk send P0 due compliance risk. New app should use v2 envelope only. |
 | Notifications | `/api/notifications` | `notifications` | `NotificationsController` | Yes | P1 | Served. `NotificationsModule` registers `NotificationsController` (`@Controller('notifications')`) and is imported by `AppModule`. Unregistered `notification.controller.ts` was removed. Live methods: list, unread-count, read, read-all, delete, preferences. |
 | Schedule | `/api/schedule` | `schedule` | `ScheduleController` | Yes | P1 | List, daily/weekly/monthly, summary, create. Client must not pass API base into endpoint names. |
-| Reporting | `/api/reporting` | `reporting` | `ReportingController` | Yes | P0/P1 | Fix ` delinquency-report` route typo. Deprecate `/api/reports` alias for operator app. |
+| Reporting | `/api/reporting` | `reporting` | `ReportingController` | Yes | P0/P1 | Fix the leading-space `delinquency-report` route typo. Deprecate `/api/reports` alias for operator app. |
 | Dashboard | `/api/dashboard` | `dashboard` | `DashboardController`, `TenantDashboardController` | Temporary | P1 | Existing metrics/action-intents. Long-term operator command center should move to `/api/command-center`. |
 | Command center | `/api/command-center` | `briefing`, `dashboard`, `feed`, `copilot` | TBD | Yes | P0 new | New operator command center route family should aggregate decisions, signals, evidence, approvals. |
 | Decision records | `/api/decisions` | `decisions` | `DecisionRecordController` | Yes | P0 | First-class persisted decision/audit linkage for command-center surfaced recommendations and approvals. |
@@ -166,7 +166,7 @@ P0:
 2. Remove or replace `/payment-methods` frontend usage.
 3. Canonicalize `applications` vs `rental-applications`.
 4. Canonicalize inspections and explicitly own inspection request routes.
-5. Fix reporting route typo ` delinquency-report`.
+5. Fix reporting route typo (leading space): `delinquency-report`.
 6. Simplify global prefix exclusions for leasing and e-signature.
 7. Add contract tests for route existence and envelopes for P0 route families.
 

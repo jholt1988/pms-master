@@ -340,7 +340,7 @@ After QuickBooks testing is complete, the next critical feature is:
 ### Documentation
 - **Testing Guide:** `QUICKBOOKS_TESTING_GUIDE.md`
 - **API Docs:** http://localhost:3001/api/docs
-- **Intuit Developer Docs:** https://developer.intuit.com/app/developer/qbo/docs
+- **Intuit Developer Docs:** https://developer.intuit.com/app/developer/qbo/docs/get-started
 
 ### Postman Collection
 - **File:** `QuickBooks_Integration_Tests.postman_collection.json`

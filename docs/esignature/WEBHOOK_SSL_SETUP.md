@@ -623,7 +623,7 @@ curl -X POST https://your-domain.com/webhooks/esignature \
 
 ## Additional Resources
 
-- [DocuSign Connect Documentation](https://developers.docusign.com/docs/esign-rest-api/esign101/concepts/connect/)
+- [DocuSign Connect Documentation](https://developers.docusign.com/platform/webhooks/connect/)
 - [Let's Encrypt Documentation](https://letsencrypt.org/docs/)
 - [ngrok Documentation](https://ngrok.com/docs)
 - [NestJS HTTPS Configuration](https://docs.nestjs.com/faq/http-adapter)

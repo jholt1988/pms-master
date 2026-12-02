@@ -118,7 +118,7 @@ See `tenant_portal_backend/src/common/errors/error-codes.enum.ts` for complete l
 | GET    | `/api/estimates/:id`                 | `getEstimate`                      | -                              | `Estimate`       | JWT                 |
 | PATCH  | `/api/estimates/:id`                 | `updateEstimate`                   | `UpdateEstimateDto`            | `Estimate`       | JWT                 |
 | POST   | `/api/estimates/:id/approve`         | `approveEstimate`                  | -                              | `Estimate`       | JWT                 |
-post   | `/api/estimates/:id/reject`          | `rejectEstimate`                   | -                              | `Estimate`       | JWT                 |
+| post   | `/api/estimates/:id/reject`          | `rejectEstimate`                   | -                              | `Estimate`       | JWT                 |
 | POST   | `/api/estimates/:id/convert-to-maintenance` | `convertToMaintenanceRequests` | -                              | `MaintenanceRequest[]` | JWT                 |
 | GET    | `/api/estimates/:id/line-items`      | `getEstimateLineItems`             | -                              | `LineItem[]`     | JWT                 |
 

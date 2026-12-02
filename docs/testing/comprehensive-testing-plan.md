@@ -8,19 +8,19 @@
 
 ## 📋 Table of Contents
 
-1. [Testing Strategy Overview](#testing-strategy-overview)
-2. [Test Environment Setup](#test-environment-setup)
-3. [Unit Testing Plan](#unit-testing-plan)
-4. [Integration Testing Plan](#integration-testing-plan)
-5. [End-to-End Testing Plan](#end-to-end-testing-plan)
-6. [API Testing Plan](#api-testing-plan)
-7. [Email Notification Testing](#email-notification-testing)
-8. [AI Features Testing](#ai-features-testing)
-9. [Performance Testing](#performance-testing)
-10. [Security Testing](#security-testing)
-11. [Test Data Management](#test-data-management)
-12. [Continuous Integration](#continuous-integration)
-13. [Test Reporting](#test-reporting)
+1. [Testing Strategy Overview](#-testing-strategy-overview)
+2. [Test Environment Setup](#-test-environment-setup)
+3. [Unit Testing Plan](#-unit-testing-plan)
+4. [Integration Testing Plan](#-integration-testing-plan)
+5. [End-to-End Testing Plan](#-end-to-end-testing-plan)
+6. [API Testing Plan](#-api-testing-plan)
+7. [Email Notification Testing](#-email-notification-testing)
+8. [AI Features Testing](#-ai-features-testing)
+9. [Performance Testing](#-performance-testing)
+10. [Security Testing](#-security-testing)
+11. [Test Data Management](#-test-data-management)
+12. [Continuous Integration](#-continuous-integration)
+13. [Test Reporting](#-test-reporting)
 
 ---
 

@@ -164,7 +164,7 @@ The repository now includes a code-level implementation layer that closes major 
 
 ## C. Gap Register
 
-The canonical repo-verification traceability artifact is now [keyring-os-traceability-matrix.md](/c:/Users/plabr/Dev/pms-master/docs/user-stories/keyring-os-traceability-matrix.md). `Repo Status` values in that matrix are authoritative for traceability verification. The gap register below remains the canonical unresolved-decision and audit-risk register.
+The canonical repo-verification traceability artifact is now [keyring-os-traceability-matrix.md](./keyring-os-traceability-matrix.md). `Repo Status` values in that matrix are authoritative for traceability verification. The gap register below remains the canonical unresolved-decision and audit-risk register.
 
 | Gap ID | Story/File | Related Matrix Story ID(s) | Gap Type | Description | Why it cannot be safely resolved | What decision/input is needed |
 |---|---|---|---|---|---|---|
@@ -206,7 +206,7 @@ The canonical repo-verification traceability artifact is now [keyring-os-traceab
 
 ## D. Traceability Reference
 
-The canonical traceability register for the current repository is [keyring-os-traceability-matrix.md](/c:/Users/plabr/Dev/pms-master/docs/user-stories/keyring-os-traceability-matrix.md).
+The canonical traceability register for the current repository is [keyring-os-traceability-matrix.md](./keyring-os-traceability-matrix.md).
 
 Use that matrix for:
 

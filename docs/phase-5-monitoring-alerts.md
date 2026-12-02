@@ -25,7 +25,7 @@ Private beta must not launch until:
 | Background jobs | `background_job_errors_total` | `PrometheusService` |
 | Event processing | `event_bus_errors_total` | `PrometheusService` |
 | AI provider/service | `ai_service_errors_total`, `ai_service_duration_seconds` | `PrometheusService` |
-| Webhook endpoints | `http_errors_total{route=~".*(webhooks|webhook).*"}` | `HttpMetricsInterceptor` |
+| Webhook endpoints | `http_errors_total{route=~".*(webhooks\|webhook).*"}` | `HttpMetricsInterceptor` |
 | Auth failures | `http_errors_total{route=~".*auth.*"}` | `HttpMetricsInterceptor` |
 
 ## Phase 5 Gate Alerts

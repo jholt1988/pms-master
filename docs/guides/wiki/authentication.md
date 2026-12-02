@@ -330,6 +330,6 @@ Response: { valid: boolean, user: User }
 - Use "Remember Me" when available (future enhancement)
 
 ## Related Documentation
-- [Routing System](Routing-System.md) - Route guards and navigation
-- [User Management](User-Management.md) - Admin user management (future)
-- [Security](Security.md) - Security policies and compliance (future)
+- [Routing System](routing-system.md) - Route guards and navigation
+- User Management — admin user management (future)
+- [Security](security.md) - Security policies and compliance (future)

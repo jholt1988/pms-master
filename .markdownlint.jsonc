@@ -1,0 +1,76 @@
+{
+  // Rule config for the docs workflow's Markdown lint step.
+  // That step runs DavidAnson/markdownlint-cli2-action@v17, which is
+  // markdownlint-cli2 0.14.0 (markdownlint 0.35.0), over docs/**/*.md.
+  // cli2 loads this file from the repo root automatically, so the workflow
+  // does not pass a config flag.
+  //
+  // On main, with no config, that lint reported 17485 errors in 320 of 323
+  // files. The rules turned off below are stylistic (line length, blank
+  // lines, list and heading cosmetics, inline HTML, unlabeled fences).
+  // Counts are from that baseline run. Link fragments, reference links,
+  // and table structure stay enabled.
+  "default": true,
+
+  // 117. Docs mix "-" and "*" unordered-list markers.
+  "MD004": false,
+
+  // 68. Nested lists use inconsistent indent widths.
+  "MD007": false,
+
+  // 465. Incidental trailing whitespace. The rule already allows the
+  // two-space hard line break; the remaining hits are not broken markup.
+  "MD009": false,
+
+  // 391. Extra blank lines between sections.
+  "MD012": false,
+
+  // 4830. Default limit is 80 columns. Tables, URLs, and prose run longer.
+  "MD013": false,
+
+  // 3376. Headings sit flush against the following list or paragraph.
+  "MD022": false,
+
+  // 188 across a file, and still 20 with siblings_only. The leftovers are
+  // repeated subsection titles under one parent (user-story blocks such as
+  // "Execution Flow", and a second "Clients" / "Sequencing" pair in the
+  // cents cutover notes). Renaming them would change the docs.
+  "MD024": false,
+
+  // 20. Long reports use a second h1 for a part or summary heading.
+  "MD025": false,
+
+  // 173. Headings intentionally end with ":" or "?".
+  "MD026": false,
+
+  // 162. Ordered lists repeat "1." or skip numbers.
+  "MD029": false,
+
+  // 342. Mixed one- and two-space gaps after list markers.
+  "MD030": false,
+
+  // 1188. Code fences sit against the surrounding paragraph.
+  "MD031": false,
+
+  // 4910. Lists are not wrapped in blank lines.
+  "MD032": false,
+
+  // 131. Docs use inline HTML for breaks, anchors, and callouts.
+  "MD033": false,
+
+  // 132. Raw URLs are left unwrapped.
+  "MD034": false,
+
+  // 423. Bold lines are used as section labels.
+  "MD036": false,
+
+  // 427. Fenced snippets are often unlabeled.
+  "MD040": false,
+
+  // 36. Some files open with a metadata line or a paragraph, not an h1.
+  "MD041": false,
+
+  // 43. Tables sit against surrounding text, same pattern as the other
+  // disabled blank-line rules.
+  "MD058": false
+}

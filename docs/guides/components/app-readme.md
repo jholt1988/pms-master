@@ -9,7 +9,6 @@
 - [App](App/README.md)
 - [AuthContext](AuthContext/README.md)
 - [ExpenseTrackerPage](ExpenseTrackerPage/README.md)
-- [index](index/README.md)
 - [LeaseManagementPage](LeaseManagementPage/README.md)
 - [LoginPage](LoginPage/README.md)
 - [MaintenanceDashboard](MaintenanceDashboard/README.md)
